@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"nombre": "Límite en el mapa del demarcador de 1903", "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile", "km": 48.8}, "geometry": {"type": "LineString", "coordinates": [[-72.69304497, -48.89751244], [-73.04289176, -49.27119083]]}}]}

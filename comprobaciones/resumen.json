@@ -1,0 +1,52 @@
+[
+ {
+  "nombre": "Límite reclamado por Chile",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "km": 43.5,
+  "categoria": "trazados",
+  "archivo": "limite_reclamado_por_chile"
+ },
+ {
+  "nombre": "Límite reclamado por Argentina",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "km": 71.3,
+  "categoria": "trazados",
+  "archivo": "limite_reclamado_por_argentina"
+ },
+ {
+  "nombre": "Límite en el mapa del laudo de 1902",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "km": 45.0,
+  "categoria": "limites",
+  "archivo": "limite_en_el_mapa_del_laudo_de_1902"
+ },
+ {
+  "nombre": "Límite en el mapa del demarcador de 1903",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "km": 48.8,
+  "categoria": "limites",
+  "archivo": "limite_en_el_mapa_del_demarcador_de_1903"
+ },
+ {
+  "nombre": "Pequeña porción del límite cedida a Chile por el tribunal arbitral de 1994",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "km": 3.6,
+  "categoria": "limites",
+  "archivo": "pequena_porcion_del_limite_cedida_a_chile_por_el_tribunal_arbitral_de_"
+ },
+ {
+  "nombre": "Pequeña porción reclamada en algunos mapas por Chile (final del cordón Martínez de Rozas)",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "km": 11.6,
+  "categoria": "trazados",
+  "archivo": "pequena_porcion_reclamada_en_algunos_mapas_por_chile_final_del_cordon_"
+ },
+ {
+  "nombre": "Zona en disputa",
+  "grupo": "Disputa de la laguna del Desierto entre Argentina y Chile",
+  "descripcion": "Área entre la línea reclamada por Chile y la reclamada por Argentina, del hito 62 al monte Fitz Roy.",
+  "km2": 482.5,
+  "categoria": "zonas",
+  "archivo": "zona_en_disputa"
+ }
+]
